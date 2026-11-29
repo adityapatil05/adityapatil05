@@ -41,3 +41,40 @@ A frontend demonstration project built using React and Vite.
 A web application for discovering and exploring meal recipes.
 
 - **Tech Stack:** React / JavaScript .
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adityapatil05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityapatil05&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adityapatil05&theme=tokyonight&hide_border=true" />
+</p>
+
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/adityapatil05">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/aditya-mhatarmare0101">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+### 💭 My Developer Philosophy
+
+*"Great things are built one line of code at a time."*
+
+⭐ Thanks for visiting my profile!
