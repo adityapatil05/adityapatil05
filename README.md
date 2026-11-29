@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hey, I'm Aditya Patil 👋
 
-<!--
-**adityapatil05/adityapatil05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Software Developer | Java Developer | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I'm an IT Engineering graduate currently pursuing postgraduate studies in Advanced Computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new technologies, solving programming problems, and building applications that solve real-world problems.
+
+- 🎓 IT Engineering Graduate
+- 🌱 Currently learning Java, DSA and Full Stack Development
+- 💡 Interested in Software Engineering and Application Development
+- 🚀 Building projects and improving my problem-solving skills
+- 📍 India
+
+---
+
+### 💻 Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,mysql,git,github,vscode" />
+</p>
+---
+
+### 🚀 Featured Projects
+
+#### 💊 InstantPharma
+A hyperlocal medicine delivery platform connecting customers with nearby pharmacies.
+
+- Multi-role platform for customers, retailers and delivery personnel.
+- Designed to simplify medicine ordering and local pharmacy accessibility.
+- **Tech Stack:** Flutter, Dart, Firebase.
+
+
+#### ⚛️ React Client Demo
+A frontend demonstration project built using React and Vite.
+
+- **Tech Stack:** React, Vite, JavaScript, Node, Express, Mysql, Aviens, Nodemailer, Rest API, Bootstrap.
+
+
+#### 🍽️ Meal Recipe
+A web application for discovering and exploring meal recipes.
+
+- **Tech Stack:** React / JavaScript .
