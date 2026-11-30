@@ -14,7 +14,7 @@ I am an IT Engineering graduate currently pursuing postgraduate studies in Advan
 ### [Retail Business Management Platform](https://github.com/adityapatil05/Vite_React-Client_Demo-Project)
 A full-stack platform for managing retail products, customers, suppliers, inventory, orders, and finances, with a customer storefront.
 
-**Tech:** React, Vite, Node.js, Express, MySQL
+**[Live demo](https://vite-react-client-demo-project.vercel.app)** · **Tech:** React, Vite, Node.js, Express, MySQL
 
 ### [Meal Recipe Explorer](https://github.com/adityapatil05/Meal_Recipe)
 A responsive recipe discovery app for searching meals and browsing recipes by cuisine.
