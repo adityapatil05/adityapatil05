@@ -11,15 +11,15 @@ I am an IT Engineering graduate currently pursuing postgraduate studies in Advan
 
 ## Featured Projects
 
-### [Vite React Client Demo](https://github.com/adityapatil05/Vite_React-Client_Demo-Project)
-A full-stack employee management system built with React, Vite, Node.js, Express, JWT authentication, and MySQL.
+### [Retail Business Management Platform](https://github.com/adityapatil05/Vite_React-Client_Demo-Project)
+A full-stack platform for managing retail products, customers, suppliers, inventory, orders, and finances, with a customer storefront.
 
-**Tech:** React, Vite, JavaScript, Node.js, Express, JWT, MySQL
+**Tech:** React, Vite, Node.js, Express, MySQL
 
-### [Meal Recipe](https://github.com/adityapatil05/Meal_Recipe)
-A responsive recipe discovery application designed to help users explore meal ideas.
+### [Meal Recipe Explorer](https://github.com/adityapatil05/Meal_Recipe)
+A responsive recipe discovery app for searching meals and browsing recipes by cuisine.
 
-**Tech:** HTML, CSS, JavaScript
+**[Live demo](https://adityapatil05.github.io/Meal_Recipe/)** · **Tech:** HTML, CSS, JavaScript, Bootstrap
 
 ## Technology Stack
 
