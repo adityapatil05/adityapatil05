@@ -21,6 +21,11 @@ A responsive recipe discovery app for searching meals and browsing recipes by cu
 
 **[Live demo](https://adityapatil05.github.io/Meal_Recipe/)** · **Tech:** HTML, CSS, JavaScript, Bootstrap
 
+### [Java DSA Array Toolkit](https://github.com/adityapatil05/java/tree/main/projects/dsa-array-toolkit)
+A dependency-free Java project demonstrating merge sort, binary search, two-sum, and array rotation, with a runnable demo and tests.
+
+**Tech:** Java
+
 ## Technology Stack
 
 <p align="left">
