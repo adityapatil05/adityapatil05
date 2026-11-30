@@ -26,6 +26,11 @@ A beginner-friendly Java project demonstrating iterative binary search on a sort
 
 **Tech:** Java
 
+### [Java Palindrome Checker](https://github.com/adityapatil05/java/tree/main/projects/palindrome-checker)
+A small Java program that checks whether text reads the same forward and backward using two pointers.
+
+**Tech:** Java
+
 ## Technology Stack
 
 <p align="left">
