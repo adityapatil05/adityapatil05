@@ -21,15 +21,10 @@ A responsive recipe discovery app for searching meals and browsing recipes by cu
 
 **[Live demo](https://adityapatil05.github.io/Meal_Recipe/)** · **Tech:** HTML, CSS, JavaScript, Bootstrap
 
-### [Java Binary Search Practice](https://github.com/adityapatil05/java/tree/main/projects/dsa-array-toolkit)
-A beginner-friendly Java project demonstrating iterative binary search on a sorted array, with a runnable example and edge-case tests.
+### [LeetCode Solutions](https://github.com/adityapatil05/LEETCODE_Submission)
+A growing collection of accepted solutions in Java, JavaScript, and SQL, automatically synced from LeetCode.
 
-**Tech:** Java
-
-### [Java Palindrome Checker](https://github.com/adityapatil05/java/tree/main/projects/palindrome-checker)
-A small Java program that checks whether text reads the same forward and backward using two pointers.
-
-**Tech:** Java
+**Tech:** Java, JavaScript, SQL · **Topics:** Algorithms, data structures, problem solving
 
 ## Technology Stack
 
